@@ -6,7 +6,9 @@
 
 **IT Support · IT-Systemadministration · Microsoft Intune · Azure · PowerShell**
 
-**Open to work / Aktiv auf Stellensuche — Berlin & Brandenburg**
+**IT-Praktikum mit Übernahmeperspektive — Berlin & Brandenburg**
+
+**Microsoft Certified: Azure Administrator Associate (AZ-104)**
 
 Junior IT-Systemadministrator · IT Support / 2nd Level · Modern Workplace · Cloud Support
 
@@ -18,15 +20,22 @@ Junior IT-Systemadministrator · IT Support / 2nd Level · Modern Workplace · C
 
 ## About me
 
-I’m an IT professional with several years of IT support and software development experience and an **Informatics degree at German master's level (ZAB assessment; original degree: inženýr)**. My professional background includes documented responsibility for a computer department. My current focus is **Windows endpoint administration, Microsoft Intune concepts, PowerShell automation, Microsoft 365, networking, and Azure fundamentals**.
+I’m an IT professional with several years of IT support and software development experience and an **Informatics degree at German master's level (ZAB assessment; original degree: inženýr)**. My professional background includes documented responsibility for a computer department. My current focus is **Windows endpoint administration, Microsoft Intune concepts, PowerShell automation, Microsoft 365, networking, and Azure administration**.
 
 This profile is a practical portfolio: reproducible labs, documented decisions, honest constraints, and code you can inspect. My public work deliberately separates **tested evidence**, **sample data**, and **future plans**.
 
 ## Für Arbeitgeber / For hiring teams
 
-Ich suche aktiv eine Festanstellung im IT-Support oder in der Junior IT-Systemadministration in Berlin und Brandenburg. Aktuelle Vollzeitweiterbildung bei alfatraining: Microsoft Endpoint Administration, Azure Administration und Netzwerkadministration (geplant bis 22.01.2027). Deutsch B2 (telc), Englisch in beruflicher Anwendung, Arabisch als Muttersprache. Zeugnisse und Lebenslauf auf Anfrage.
+Ich suche vorrangig ein IT-Praktikum mit anschließender Übernahmeperspektive im IT-Support oder in der Junior IT-Systemadministration in Berlin und Brandenburg. Aktuelle Vollzeitweiterbildung bei alfatraining: Microsoft Endpoint Administration, Azure Administration und Netzwerkadministration (geplant bis 22.01.2027). Deutsch B2 (telc), Englisch in beruflicher Anwendung, Arabisch als Muttersprache. Zeugnisse und Lebenslauf auf Anfrage.
 
 **[Beruflicher Kontakt über LinkedIn](https://www.linkedin.com/in/yamen-chaban/) · [Portfolio mit Projektnachweisen](https://yamen-chaban.github.io/yamen-chaban/)**
+
+## Zertifikate & berufliche Anerkennung
+
+- **Microsoft Certified: Azure Administrator Associate (AZ-104)** — Microsoft, 18.12.2026 (gültig bis 19.12.2027).
+- **Microsoft Endpoint Administration** — alfatraining, 26.10.–20.11.2026, 160 Unterrichtseinheiten, mit ausgezeichnetem Erfolg (Lehrgangszertifikat, keine MD-102-Herstellerzertifizierung).
+- **Berufsbezeichnung Ingenieur** — Genehmigung der Brandenburgischen Ingenieurkammer vom 29.10.2026.
+- CompTIA Network+: Weiterbildung laufend, keine Herstellerzertifizierung angegeben.
 
 ## Technical focus
 
