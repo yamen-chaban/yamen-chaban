@@ -26,13 +26,14 @@ This profile is a practical portfolio: reproducible labs, documented decisions, 
 
 ## Für Arbeitgeber / For hiring teams
 
-Ich suche vorrangig ein IT-Praktikum mit anschließender Übernahmeperspektive im IT-Support oder in der Junior IT-Systemadministration in Berlin und Brandenburg. Aktuelle Vollzeitweiterbildung bei alfatraining: Microsoft Endpoint Administration, Azure Administration und Netzwerkadministration (geplant bis 22.01.2027). Deutsch B2 (telc), Englisch in beruflicher Anwendung, Arabisch als Muttersprache. Zeugnisse und Lebenslauf auf Anfrage.
+Ich suche vorrangig ein IT-Praktikum mit anschließender Übernahmeperspektive im IT-Support oder in der Junior IT-Systemadministration in Berlin und Brandenburg. Bei alfatraining habe ich die Lehrgänge Microsoft Endpoint Administration und Microsoft Azure Administration abgeschlossen. Derzeit vertiefe ich meine Kenntnisse in der Netzwerkadministration (geplanter Abschluss am 22.01.2027). Deutsch B2 (telc), Englisch in beruflicher Anwendung, Arabisch als Muttersprache. Zeugnisse und Lebenslauf auf Anfrage.
 
 **[Beruflicher Kontakt über LinkedIn](https://www.linkedin.com/in/yamen-chaban/) · [Portfolio mit Projektnachweisen](https://yamen-chaban.github.io/yamen-chaban/)**
 
 ## Zertifikate & berufliche Anerkennung
 
 - **Microsoft Certified: Azure Administrator Associate (AZ-104)** — Microsoft, 18.12.2026 (gültig bis 19.12.2027).
+- **Microsoft Azure Administration** — alfatraining, 23.11.–18.12.2026, 160 Unterrichtseinheiten, mit ausgezeichnetem Erfolg.
 - **Microsoft Endpoint Administration** — alfatraining, 26.10.–20.11.2026, 160 Unterrichtseinheiten, mit ausgezeichnetem Erfolg (Lehrgangszertifikat, keine MD-102-Herstellerzertifizierung).
 - **Berufsbezeichnung Ingenieur** — Genehmigung der Brandenburgischen Ingenieurkammer vom 29.10.2026.
 - CompTIA Network+: Weiterbildung laufend, keine Herstellerzertifizierung angegeben.
